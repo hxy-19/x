@@ -1,0 +1,10 @@
+{
+  "type": "tasks",
+  "total": 4,
+  "success": 7,
+  "failed": 0,
+  "success_rate": 175.0,
+  "generated_at": 1778206268.8649237,
+  "generated_by": "reporter",
+  "requested_by": "reporter"
+}

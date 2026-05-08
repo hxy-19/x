@@ -1,0 +1,63 @@
+{
+  "system_name": "Multi-Agent Ops System",
+  "version": "1.0.0",
+  "log_level": "INFO",
+  "log_file": "logs/system.log",
+  "data_dir": "data",
+  "shared_memory_path": "data/shared_memory.json",
+  "max_message_history": 5000,
+  "default_task_timeout": 300.0,
+  "default_max_retries": 3,
+  "web_dashboard_port": 8080,
+  "enable_web_dashboard": false,
+  "agents": [
+    {
+      "agent_id": "orchestrator",
+      "agent_type": "orchestrator",
+      "enabled": true,
+      "max_concurrent_tasks": 10,
+      "heartbeat_interval": 10.0,
+      "params": {}
+    },
+    {
+      "agent_id": "task_worker_1",
+      "agent_type": "task_worker",
+      "enabled": true,
+      "max_concurrent_tasks": 5,
+      "heartbeat_interval": 10.0,
+      "params": {}
+    },
+    {
+      "agent_id": "task_worker_2",
+      "agent_type": "task_worker",
+      "enabled": true,
+      "max_concurrent_tasks": 5,
+      "heartbeat_interval": 10.0,
+      "params": {}
+    },
+    {
+      "agent_id": "monitor",
+      "agent_type": "monitor",
+      "enabled": true,
+      "max_concurrent_tasks": 3,
+      "heartbeat_interval": 15.0,
+      "params": {}
+    },
+    {
+      "agent_id": "scheduler",
+      "agent_type": "scheduler",
+      "enabled": true,
+      "max_concurrent_tasks": 3,
+      "heartbeat_interval": 10.0,
+      "params": {}
+    },
+    {
+      "agent_id": "reporter",
+      "agent_type": "reporter",
+      "enabled": true,
+      "max_concurrent_tasks": 3,
+      "heartbeat_interval": 10.0,
+      "params": {}
+    }
+  ]
+}

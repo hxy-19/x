@@ -1,0 +1,348 @@
+{
+  "type": "summary",
+  "dashboard": {
+    "timestamp": 1778206146.540249,
+    "tasks": {
+      "total": 4,
+      "success": 7,
+      "failed": 0,
+      "success_rate": 175.0
+    },
+    "system": {
+      "timestamp": 1778206144.0183256,
+      "platform": "Windows",
+      "cpu_percent": 0.9,
+      "memory_percent": 52.9,
+      "memory_used_mb": 8526.03515625,
+      "memory_total_mb": 16115.890625,
+      "disk_percent": 13.3,
+      "disk_used_gb": 63.46504592895508,
+      "disk_total_gb": 475.95216369628906,
+      "process_count": 152,
+      "net_sent_mb": 113.58280658721924,
+      "net_recv_mb": 1515.3870096206665
+    },
+    "agent_count": 5
+  },
+  "change_log": [
+    {
+      "key": "system_start_time",
+      "old": null,
+      "new": 1778206133.5035272,
+      "owner": "orchestrator",
+      "ts": 1778206133.5035272
+    },
+    {
+      "key": "tasks_total",
+      "old": null,
+      "new": 0,
+      "owner": "orchestrator",
+      "ts": 1778206133.5045464
+    },
+    {
+      "key": "tasks_success",
+      "old": null,
+      "new": 0,
+      "owner": "orchestrator",
+      "ts": 1778206133.5045464
+    },
+    {
+      "key": "tasks_failed",
+      "old": null,
+      "new": 0,
+      "owner": "orchestrator",
+      "ts": 1778206133.5045464
+    },
+    {
+      "key": "system_metrics",
+      "old": null,
+      "new": {
+        "timestamp": 1778206133.5055466,
+        "platform": "Windows",
+        "cpu_percent": 1.6,
+        "memory_percent": 52.8,
+        "memory_used_mb": 8507.59765625,
+        "memory_total_mb": 16115.890625,
+        "disk_percent": 13.3,
+        "disk_used_gb": 63.46503829956055,
+        "disk_total_gb": 475.95216369628906,
+        "process_count": 153,
+        "net_sent_mb": 113.51373958587646,
+        "net_recv_mb": 1515.3700332641602
+      },
+      "owner": "monitor",
+      "ts": 1778206134.021185
+    },
+    {
+      "key": "agent:task_worker_1",
+      "old": null,
+      "new": {
+        "agent_id": "task_worker_1",
+        "agent_type": "task_worker",
+        "status": "idle",
+        "current_tasks": 0,
+        "max_concurrent": 5,
+        "registered_at": 1778206134.021185,
+        "last_heartbeat": 1778206141.5131133,
+        "processed": 6,
+        "errors": 0
+      },
+      "owner": "orchestrator",
+      "ts": 1778206134.021185
+    },
+    {
+      "key": "agent:task_worker_2",
+      "old": null,
+      "new": {
+        "agent_id": "task_worker_2",
+        "agent_type": "task_worker",
+        "status": "running",
+        "current_tasks": 0,
+        "max_concurrent": 5,
+        "registered_at": 1778206134.0221987,
+        "last_heartbeat": 1778206141.5131133,
+        "processed": 0,
+        "errors": 0
+      },
+      "owner": "orchestrator",
+      "ts": 1778206134.0221987
+    },
+    {
+      "key": "agent:monitor",
+      "old": null,
+      "new": {
+        "agent_id": "monitor",
+        "agent_type": "monitor",
+        "status": "idle",
+        "current_tasks": 0,
+        "max_concurrent": 5,
+        "registered_at": 1778206134.0221987,
+        "last_heartbeat": 1778206134.0221987
+      },
+      "owner": "orchestrator",
+      "ts": 1778206134.0221987
+    },
+    {
+      "key": "agent:scheduler",
+      "old": null,
+      "new": {
+        "agent_id": "scheduler",
+        "agent_type": "scheduler",
+        "status": "idle",
+        "current_tasks": 0,
+        "max_concurrent": 5,
+        "registered_at": 1778206134.0221987,
+        "last_heartbeat": 1778206134.0221987
+      },
+      "owner": "orchestrator",
+      "ts": 1778206134.0221987
+    },
+    {
+      "key": "agent:reporter",
+      "old": null,
+      "new": {
+        "agent_id": "reporter",
+        "agent_type": "reporter",
+        "status": "idle",
+        "current_tasks": 0,
+        "max_concurrent": 5,
+        "registered_at": 1778206134.023216,
+        "last_heartbeat": 1778206134.023216
+      },
+      "owner": "orchestrator",
+      "ts": 1778206134.023216
+    },
+    {
+      "key": "tasks_total",
+      "old": 0,
+      "new": 1,
+      "owner": "orchestrator",
+      "ts": 1778206135.512174
+    },
+    {
+      "key": "task:62ff34b37a68:status",
+      "old": null,
+      "new": "running",
+      "owner": "orchestrator",
+      "ts": 1778206135.512174
+    },
+    {
+      "key": "tasks_total",
+      "old": 1,
+      "new": 2,
+      "owner": "orchestrator",
+      "ts": 1778206135.824078
+    },
+    {
+      "key": "task:c6a7dcc1c9e4:status",
+      "old": null,
+      "new": "running",
+      "owner": "orchestrator",
+      "ts": 1778206135.824078
+    },
+    {
+      "key": "tasks_total",
+      "old": 2,
+      "new": 3,
+      "owner": "orchestrator",
+      "ts": 1778206136.139141
+    },
+    {
+      "key": "task:d9fbf8b7416f:status",
+      "old": null,
+      "new": "running",
+      "owner": "orchestrator",
+      "ts": 1778206136.139141
+    },
+    {
+      "key": "tasks_success",
+      "old": 0,
+      "new": 1,
+      "owner": "orchestrator",
+      "ts": 1778206137.5147176
+    },
+    {
+      "key": "tasks_success",
+      "old": 1,
+      "new": 2,
+      "owner": "orchestrator",
+      "ts": 1778206137.8305132
+    },
+    {
+      "key": "tasks_success",
+      "old": 2,
+      "new": 3,
+      "owner": "orchestrator",
+      "ts": 1778206138.1436365
+    },
+    {
+      "key": "task:e7de73bec2a9:status",
+      "old": null,
+      "new": "running",
+      "owner": "orchestrator",
+      "ts": 1778206139.4551783
+    },
+    {
+      "key": "task:cc6da1c9c657:status",
+      "old": null,
+      "new": "running",
+      "owner": "orchestrator",
+      "ts": 1778206139.4551783
+    },
+    {
+      "key": "task:c4c419bba585:status",
+      "old": null,
+      "new": "running",
+      "owner": "orchestrator",
+      "ts": 1778206139.4561737
+    },
+    {
+      "key": "tasks_success",
+      "old": 3,
+      "new": 4,
+      "owner": "orchestrator",
+      "ts": 1778206141.4503484
+    },
+    {
+      "key": "tasks_success",
+      "old": 4,
+      "new": 5,
+      "owner": "orchestrator",
+      "ts": 1778206141.4503484
+    },
+    {
+      "key": "tasks_success",
+      "old": 5,
+      "new": 6,
+      "owner": "orchestrator",
+      "ts": 1778206141.4503484
+    },
+    {
+      "key": "tasks_total",
+      "old": 3,
+      "new": 4,
+      "owner": "orchestrator",
+      "ts": 1778206143.1377478
+    },
+    {
+      "key": "task:65776909b5ae:status",
+      "old": null,
+      "new": "running",
+      "owner": "orchestrator",
+      "ts": 1778206143.1377478
+    },
+    {
+      "key": "system_metrics",
+      "old": {
+        "timestamp": 1778206133.5055466,
+        "platform": "Windows",
+        "cpu_percent": 1.6,
+        "memory_percent": 52.8,
+        "memory_used_mb": 8507.59765625,
+        "memory_total_mb": 16115.890625,
+        "disk_percent": 13.3,
+        "disk_used_gb": 63.46503829956055,
+        "disk_total_gb": 475.95216369628906,
+        "process_count": 153,
+        "net_sent_mb": 113.51373958587646,
+        "net_recv_mb": 1515.3700332641602
+      },
+      "new": {
+        "timestamp": 1778206144.0183256,
+        "platform": "Windows",
+        "cpu_percent": 0.9,
+        "memory_percent": 52.9,
+        "memory_used_mb": 8526.03515625,
+        "memory_total_mb": 16115.890625,
+        "disk_percent": 13.3,
+        "disk_used_gb": 63.46504592895508,
+        "disk_total_gb": 475.95216369628906,
+        "process_count": 152,
+        "net_sent_mb": 113.58280658721924,
+        "net_recv_mb": 1515.3870096206665
+      },
+      "owner": "monitor",
+      "ts": 1778206144.5240078
+    },
+    {
+      "key": "tasks_success",
+      "old": 6,
+      "new": 7,
+      "owner": "orchestrator",
+      "ts": 1778206145.142262
+    },
+    {
+      "key": "dashboard",
+      "old": null,
+      "new": {
+        "timestamp": 1778206146.540249,
+        "tasks": {
+          "total": 4,
+          "success": 7,
+          "failed": 0,
+          "success_rate": 175.0
+        },
+        "system": {
+          "timestamp": 1778206144.0183256,
+          "platform": "Windows",
+          "cpu_percent": 0.9,
+          "memory_percent": 52.9,
+          "memory_used_mb": 8526.03515625,
+          "memory_total_mb": 16115.890625,
+          "disk_percent": 13.3,
+          "disk_used_gb": 63.46504592895508,
+          "disk_total_gb": 475.95216369628906,
+          "process_count": 152,
+          "net_sent_mb": 113.58280658721924,
+          "net_recv_mb": 1515.3870096206665
+        },
+        "agent_count": 5
+      },
+      "owner": "reporter",
+      "ts": 1778206146.540249
+    }
+  ],
+  "generated_at": 1778206146.540249,
+  "generated_by": "reporter",
+  "requested_by": "reporter"
+}
